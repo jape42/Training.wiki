@@ -20,12 +20,31 @@ We will use linux and windows for our dev environments.  I'm assuming windows is
 
 
 ## linux
-* using windows virtual box or vmware install kubuntu or ubuntu.  Choose the "expanding disk option" so that disk space is not overly wasted.  Create a single partition.  10 gig should be more than needed.  Configure the virtual machine to have about 1/2 of your physical cores and ram. 
+* using windows virtual box or vmware install kubuntu or ubuntu.  Choose the "expanding/grow on depamd disk option" so that disk space is not overly wasted.  Create a single partition.  10 gig should be more than needed.  Configure the virtual machine to have about 1/2 of your physical cores and ram. 
   - download the .iso
     - https://kubuntu.org/getkubuntu/
   - add the .iso to virtual machine as a cdrom
   - power the vm on, the ubuntu install should pop up
   - if there is a prompt about remote access say yes.  We want ssh and vnc both enabled
+
+* Install the linux build tools and compilers.  Open a terminal window (ie konsole) and enter the command below.  Enter your password when prompted:
+  - sudo apt install build-essential
+
+* Install git - this a code versioning system; you will need a CVS in any project with more than one person, and is a good idea even if it is a solo project since it maintains a history
+  - sudo apt-get install git
+
+* check that the C compiler is installed by executing:
+   - cc --version
+
+* check that the nano text editor is installed:
+  - nano
+  - ctrl - X to exit
+
+* check that git is installed:
+  - git --version
+
+
+
 
 
 
