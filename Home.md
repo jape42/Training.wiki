@@ -1,5 +1,5 @@
 
-* Lesson 1 - Environment and tool setup
-* Lesson 2
+Intro to coding - tools and tips
+
 
 
