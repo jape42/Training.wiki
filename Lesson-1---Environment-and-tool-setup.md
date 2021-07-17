@@ -13,10 +13,13 @@ We will use linux and windows for our dev environments.  I'm assuming windows is
 
 ## windows
 * install virtualbox or vmware
-* use ninite to install: realvnc, python x64 3, notepad++, putty, winscp
+* use ninite website to create an installer to install: realvnc, python x64 3, notepad++, putty, winscp
   - https://ninite.com/
+* install git
+  - https://gitforwindows.org/
 * install visual studio community edition (this will take a LONG time, maybe start it overnight)
   - https://visualstudio.microsoft.com/downloads/
+  - at some point it will ask you what components to install.  Choose C, .net, visual basic, windows forms if those are options
 
 
 ## linux
@@ -30,8 +33,10 @@ We will use linux and windows for our dev environments.  I'm assuming windows is
 * Install the linux build tools and compilers.  Open a terminal window (ie konsole) and enter the command below.  Enter your password when prompted:
   - sudo apt install build-essential
 
-* Install git - this a code versioning system; you will need a CVS in any project with more than one person, and is a good idea even if it is a solo project since it maintains a history
-  - sudo apt-get install git
+* Install git - this a Code Versioning System; you will need a CVS in any project with more than one person, and is a good idea even if it is a solo project since it maintains a history.  The gui packages are not super but are platform independent.
+  - sudo apt install git
+  - sudo apt install git-gui
+
 
 * check that the C compiler is installed by executing:
    - cc --version
