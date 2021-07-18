@@ -21,7 +21,7 @@ These examples use google sheets.  Excel or libreoffice will have similar functi
 
 # Homework
 1. create a new spreadsheet in google sheets
-2. Rename a Tab in the spreadsheet to be "Data"
+2. Rename a Tab/sheet in the spreadsheet to be "Data"
 3. Save this CSV file to your local PC.  It is the covid data for Ottawa
    - https://www.arcgis.com/sharing/rest/content/items/6bfe7832017546e5b30c5cc6a201091b/data
 4. Open this file in notepad++ or other text editor to examine it
