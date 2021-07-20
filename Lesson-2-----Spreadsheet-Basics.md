@@ -66,15 +66,19 @@ These examples use google sheets.  Excel or libreoffice will have similar functi
      - find the max 
      - use the / operator to add a cell that contains the ratio of the minimum number of cases to the maximum number of cases (from the 7 day average column) for May
 8. create a new sheet.  Use the builtin IMPORTDATA() function to pull the data into this sheet
+   - find the IMPORTDATA() function in the google web page listing the built in functions; read about it
+   - use the url in #3
+   - the URL may need to be in quotes or double quotes
+   - Using IMPORTDATA means that the data will auto update every day/hour
 9. create a new sheet.  Add a graph.
    - Insert -> chart or double click on existing chart to edit it
    - X-axis should be the date column
    - Series is the Y axis - use 7 day average column for this
    - Add a title, label for x axis, and label for y axis to the graph.  Double click on the graph to bring up edit menu of needed.
 10. Create a simple filter
-   - Select the Data sheet
-   - select the header row by clicking on the row header
-   - use Data -> Create a Filter 
-   - now there are little icons in the right side of each header
-   - click the icon to filter the data - ie clear all; select a value; OK
-   - use Data -> turn off filter to remove the filter
+    - Select the Data sheet
+    - select the header row by clicking on the row header
+    - use Data -> Create a Filter 
+    - now there are little icons in the right side of each header
+    - click the icon to filter the data - ie clear all; select a value; OK
+    - use Data -> turn off filter to remove the filter
