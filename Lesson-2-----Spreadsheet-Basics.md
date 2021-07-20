@@ -50,7 +50,7 @@ These examples use google sheets.  Excel or libreoffice will have similar functi
 5. Import the file into your google sheets
    - click in cell A1
    - use File -> Import
-6. Make sure the sheet knows that column A is a Date; be default it will treat it like a number or text
+6. Make sure the sheet knows that column A is a Date; by default it will treat it like a number or text
    - select the whole A column by clicking on the header of the A column
    - Use the menu Format -> Number -> Date to tell the sheet to treat this column as a date
    - The default american date format is stupid.  Use the Format -> Number -> more formats to format the data as YYYY-MM-DD 
