@@ -65,4 +65,16 @@ These examples use google sheets.  Excel or libreoffice will have similar functi
      - use the row range syntax (ie Data!G5:G10) with the correct row numbers to find the average number for the Daily Cases by Reported Date for May 2021
      - find the max 
      - use the / operator to add a cell that contains the ratio of the minimum number of cases to the maximum number of cases (from the 7 day average column) for May
-
+8. create a new sheet.  Use the builtin IMPORTDATA() function to pull the data into this sheet
+9. create a new sheet.  Add a graph.
+   - Insert -> chart or double click on existing chart to edit it
+   - X-axis should be the date column
+   - Series is the Y axis - use 7 day average column for this
+   - Add a title, label for x axis, and label for y axis to the graph.  Double click on the graph to bring up edit menu of needed.
+10. Create a simple filter
+   - Select the Data sheet
+   - select the header row by clicking on the row header
+   - use Data -> Create a Filter 
+   - now there are little icons in the right side of each header
+   - click the icon to filter the data - ie clear all; select a value; OK
+   - use Data -> turn off filter to remove the filter
