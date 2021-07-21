@@ -15,7 +15,7 @@ These examples use google sheets.  Excel or libreoffice will have similar functi
 ## In the same sheet
 - cells have "addresses" which are their row and column ie A1 is the top left cell
 - the = operator tells the spreadsheet you want it to perform a calculation
-- =A1 means pull the value from A1 into my call
+- =A1 means pull the value from A1 into my cell
 - =MAX(A:A) means run the built in MAX function on all of column A and put the result in this cell 
 - =MAX(A5:A10) means run the MAX function on the cells between A5 and A10
 ## In another sheet/tab
