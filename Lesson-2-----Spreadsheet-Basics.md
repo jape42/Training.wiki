@@ -85,3 +85,9 @@ These examples use google sheets.  Excel or libreoffice will have similar functi
     - Change the filter to only show M2 drives made by Samsung
       - click the icon to filter the data - ie clear all; select a value; OK
     - use Data -> turn off filter to remove the filter
+
+11. Update the Lesson 2 issue on the training project page
+    - add a comment/note to the issue when you want to schedule the next session
+    - drag the note to the done column
+
+
