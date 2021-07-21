@@ -41,8 +41,16 @@ These examples use google sheets.  Excel or libreoffice will have similar functi
 - click on the header of the column or row to select the entire row or column
 
 # Homework
-1. create a new spreadsheet in google sheets
+0. create a new spreadsheet in google sheets
    - https://docs.google.com/spreadsheets/?usp=mkt_sheets
+1. Note how spreadsheets recalculate
+    - enter a number in call A1
+    - in A2 cell enter "=A1" (without the quotes)
+    - in another cell enter "=A1+1"
+    - in another cell enter "=A2+7"
+    - cells should reflect the A1 value in their computed value
+    - update the number in A1
+      - all cells should recompute
 2. Rename a Tab/sheet in the spreadsheet to be "Data"
 3. Save this CSV file to your local PC.  It is the covid data for Ottawa:
    - https://www.arcgis.com/sharing/rest/content/items/6bfe7832017546e5b30c5cc6a201091b/data
