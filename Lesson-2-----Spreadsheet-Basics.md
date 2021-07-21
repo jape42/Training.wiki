@@ -76,9 +76,12 @@ These examples use google sheets.  Excel or libreoffice will have similar functi
    - Series is the Y axis - use 7 day average column for this
    - Add a title, label for x axis, and label for y axis to the graph.  Double click on the graph to bring up edit menu of needed.
 10. Create a simple filter
-    - Select the Data sheet
+    - We will use this data: 
+      - https://docs.google.com/spreadsheets/d/1B27_j9NDPU3cNlj2HKcrfpJKHkOf-Oi1DbuuQva2gT4/edit#gid=0
+    - use File -> Make a copy to get a copy of the spreadsheet you can modify
     - select the header row by clicking on the row header
     - use Data -> Create a Filter 
     - now there are little icons in the right side of each header
-    - click the icon to filter the data - ie clear all; select a value; OK
+    - Change the filter to only show M2 drives made by Samsung
+      - click the icon to filter the data - ie clear all; select a value; OK
     - use Data -> turn off filter to remove the filter
