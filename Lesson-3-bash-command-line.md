@@ -1,15 +1,26 @@
 # Overview
+- Bash (Bourne again shell) is the most common unix shell these days
+- before there were open source unix kernels, commercial unixes (System 5, HPUX, Solaris) came with different shells installed ( C shell, Bourne shell, sh)
+- since these shells were not open source they could not be ported to linux/BSD initially so coders created free versions which have taken over
 
 # Environment variables
+- both windows and UNIX have environment variables
+  - for example PATH is defines the directories the shell will search for executables
+    - it usually includes /bin; /sbin/; usr/bin
+- printenv and setenv can be used to set environment variables but these are not permanent
+- to update an env var permanently you need to edit a file (ie .bashrc)
 
 # Unix Commands
 One on the ideas behind unix is to create small executables that do a single thing, so there are a LOT of text based commands.  Here are some common ones:
+- echo: print to the screen# # 
 - ls: list the files in the current directory
 - pwd: print current directory
 - cd: change directory
 - cp: copy file to another file or into a directory
    - cp -r: used to copy a directory (-r = recursive)
 - chmod: change permissions on a file or dir
+- groups: show the groups for the current user
+- whoami: who am i logged in as?
 - rm: delete a file (no trash bin! its gone!) 
 - man: Display the help docs for the given command ie "man ls"
   - also: ls --help
@@ -28,13 +39,36 @@ One on the ideas behind unix is to create small executables that do a single thi
 - du: show used disk space
 - tail : print the last few lines of a file
 - mount : show mounted devices; mount new device
+- which: show the full path on the disk for a given executable
+- cat: dump a file to the screen
+- more : same as cat, but press space to page the file
 
 # Files
 - Hierarchy
-
+  - unlike windows, UNIX has a "root" node.  The very top of the filesystem is /
+    - this is why 'rm -rf /' is a very bad command
+  - hard disks, usb drives and other devices are mounted in a directory
+    - for example you might create a /windows directory in which you can mount a windows partition
+- "Hidden" files and dirs
+  - files and dirs that begin with a "." are considered hidden, so to see them with ls you need the -a option
 - Permissions
+  - unix is a multi user system
+  - multiple people can be logged on at the same time
+  - to control who has access to files permissions and group membership is used
+    - chmod: change the permissions on a file
+    - groups: show which groups i belong to
 
 # scripts
+- Have you heard the term "script kiddie"?  It is a derogatory term that refers to hackers who download malware and "just run the scripts" without really understanding the underlying code
+- a script is a text file with commands in it
+  - it is interpreted (ie not compiled)
+  - the interpreter is the program that reads the script and performs the operations contained in the script
+  - most scripts these days are bash scripts but 
+- often for neatness scripts will made executable so they can run like a regular program
+  - in order for this to work, the first line of the script must specify the interpreter:
+    - #!/bin/bash
+  - in many scripting languages the # is a comment and will not cause anything to be executed
+  - chmod +x sciptfilename
 
 # File redirection 
   - send the output of a command to a file: ls > file.txt
@@ -45,6 +79,8 @@ One on the ideas behind unix is to create small executables that do a single thi
   
 
 # Piping
+  - you can chain commands together to complete a complex task using the |
+  - cat /var/log/messages | grep -i NetworkManager | more
 
 ***
   
