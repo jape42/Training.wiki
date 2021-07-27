@@ -6,7 +6,7 @@
 # Environment variables
 - both windows and UNIX have environment variables
   - for example PATH is defines the directories the shell will search for executables
-    - it usually includes /bin; /sbin/; usr/bin
+    - it usually includes /bin; /sbin/; /usr/bin
 - printenv and setenv can be used to set environment variables but these are not permanent
 - to update an env var permanently you need to edit a file (ie .bashrc)
 - variables are delimited using a $ ie $PATH or ${PATH}
