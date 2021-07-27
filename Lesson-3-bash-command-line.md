@@ -9,6 +9,8 @@
     - it usually includes /bin; /sbin/; usr/bin
 - printenv and setenv can be used to set environment variables but these are not permanent
 - to update an env var permanently you need to edit a file (ie .bashrc)
+- variables are delimited using a $ ie $PATH or ${PATH}
+  - echo $PATH
 
 # Unix Commands
 One on the ideas behind unix is to create small executables that do a single thing, so there are a LOT of text based commands.  Here are some common ones:
@@ -63,7 +65,7 @@ One on the ideas behind unix is to create small executables that do a single thi
 - a script is a text file with commands in it
   - it is interpreted (ie not compiled)
   - the interpreter is the program that reads the script and performs the operations contained in the script
-  - most scripts these days are bash scripts but 
+  - most scripts these days are bash scripts but any interpreter can be used
 - often for neatness scripts will made executable so they can run like a regular program
   - in order for this to work, the first line of the script must specify the interpreter:
     - #!/bin/bash
