@@ -111,9 +111,27 @@ One on the ideas behind unix is to create small executables that do a single thi
     - cp Hello Hello2
     - use the more command to check the contents of Hello2
     - edit Hello2 and add more lines to the end of the file:
-      - echo "What is your name?"`
-      - read NAME`
-      - `echo "Hello $NAME"`
+      - echo "What is your name?"
+      - read NAME
+      - echo "Hello $NAME"
+  - save; run the new script
+  - update the script to prompt for a firstname and lastname then print out both on a single line
+
+- use the top command to see the top processes running on the PC
+  - press the 1 to see how each core/thread is doing
+  - press q to quit
+
+- start and kill processes
+  - start the xeyes program (or you can use xterm or another process that stays running)
+  - use control C to kill the xeyes program from the terminal
+  - run xeyes again
+  - use control Z to interrupt the xeyes program
+  - type "bg" to continue xeyes to run in the background
+  - use the ps command to find the process number of the xeyes program that is running
+    - ps -ef | grep -i xeyes
+    - use the kill command to kill the xeyes process using the first number in the above output
+
+ 
 
 
   
