@@ -87,7 +87,36 @@ One on the ideas behind unix is to create small executables that do a single thi
 ***
   
 # Homework
+- create a directory for this lesson
+  - mkdir lesson3
+  - cd lesson3
+- create a first script.  Use the nano text editor to create a script called Hello
+  - nano Hello
+  - inside the text editor add: echo "Hello World"
+  - save
+  - use ls and cat commands to verify the file exists now
+- run the script manually specifying the interpreter to use:
+  - bash Hello
+- make the script executable
+  - edit the file again.  At the very top of the file add the magic interpreter specification 
+    - #!/bin/bash
+  - save
+  - check file contents using cat command
+  - use the chmod command to make the Hello file executable:
+    -chmod +x Hello
+  - run the script.  You may need to specify ./ depending on how your $PATH variable is set
+    - ./Hello
+- read some user input
+  - create a copy of the script
+    - cp Hello Hello2
+    - use the more command to check the contents of Hello2
+    - edit Hello2 and add more lines to the end of the file:
+`echo "What is your name?"
+read NAME
+echo "Hello $NAME"
+`
 
+  
 
 
 
