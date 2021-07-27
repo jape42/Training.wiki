@@ -111,10 +111,10 @@ One on the ideas behind unix is to create small executables that do a single thi
     - cp Hello Hello2
     - use the more command to check the contents of Hello2
     - edit Hello2 and add more lines to the end of the file:
-`echo "What is your name?"
-read NAME
-echo "Hello $NAME"
-`
+>echo "What is your name?"
+>read NAME
+>echo "Hello $NAME"
+
 
   
 
