@@ -117,10 +117,12 @@ One on the ideas behind unix is to create small executables that do a single thi
   - save; run the new script
   - update the script to prompt for a firstname and lastname then print out both on a single line
 
-- redirect the output of a command to a file
-  - "ls -al /usr/bin > files.txt"
+- redirect the output of a command to a file using the > and >> operators
+  - ls -al /usr/bin > files.txt
   - edit the files.txt to examine its contents
   - examine files.txt using the more and cat commands
+  - append more data to the file 
+    - ls -al /sbin >> files.txt
 
 - use the top command to see the top processes running on the PC
   - press the 1 to see how each core/thread is doing
