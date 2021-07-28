@@ -14,7 +14,7 @@
 
 # Unix Commands
 One on the ideas behind unix is to create small executables that do a single thing, so there are a LOT of text based commands.  Here are some common ones:
-- echo: print to the screen# # 
+- echo: print to the screen 
 - ls: list the files in the current directory
 - pwd: print current directory
 - cd: change directory
