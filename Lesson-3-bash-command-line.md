@@ -117,6 +117,11 @@ One on the ideas behind unix is to create small executables that do a single thi
   - save; run the new script
   - update the script to prompt for a firstname and lastname then print out both on a single line
 
+- redirect the output of a command to a file
+  - "ls -al /usr/bin > files.txt"
+  - edit the files.txt to examine its contents
+  - examine files.txt using the more and cat commands
+
 - use the top command to see the top processes running on the PC
   - press the 1 to see how each core/thread is doing
   - press q to quit
@@ -128,6 +133,7 @@ One on the ideas behind unix is to create small executables that do a single thi
   - use control Z to interrupt the xeyes program
   - type "bg" to continue xeyes to run in the background
   - use the ps command to find the process number of the xeyes program that is running
+    - use "man kill" or "kill --help" to lean about the kill command
     - ps -ef | grep -i xeyes
     - use the kill command to kill the xeyes process using the first number in the above output
 
